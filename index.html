@@ -1,0 +1,1182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stogies & Steals Premium - Black Friday Deal</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Meta Pixel Code -->
+    <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '2029155221196117');
+    fbq('track', 'PageView');
+    </script>
+    <noscript><img height="1" width="1" style="display:none"
+    src="https://www.facebook.com/tr?id=2029155221196117&ev=PageView&noscript=1"
+    /></noscript>
+    <!-- End Meta Pixel Code -->
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary-dark: #0a0a0a;
+            --secondary-dark: #141414;
+            --tertiary-dark: #1f1f1f;
+            --accent-gold: #d4af37;
+            --accent-amber: #f4a460;
+            --cta-red: #c41e3a;
+            --cta-red-hover: #a01830;
+            --text-light: #f8f8f8;
+            --text-muted: #a8a8a8;
+            --success-green: #2ecc71;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            background-color: var(--primary-dark);
+            color: var(--text-light);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3 {
+            font-family: 'Playfair Display', serif;
+            font-weight: 700;
+            letter-spacing: -0.5px;
+        }
+
+        .giveaway-banner {
+            background: linear-gradient(135deg, rgba(46, 204, 113, 0.15) 0%, rgba(46, 204, 113, 0.08) 100%);
+            border-bottom: 2px solid var(--success-green);
+            padding: 16px;
+            text-align: center;
+            animation: slideDown 0.6s ease-out;
+        }
+
+        @keyframes slideDown {
+            from {
+                opacity: 0;
+                transform: translateY(-20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .giveaway-text {
+            font-size: 14px;
+            color: var(--success-green);
+            font-weight: 600;
+            letter-spacing: 0.5px;
+            font-family: 'Inter', sans-serif;
+        }
+
+        .giveaway-highlight {
+            color: #4ade80;
+            font-weight: 700;
+            font-size: 15px;
+        }
+
+        .hero {
+            background: linear-gradient(135deg, var(--primary-dark) 0%, var(--secondary-dark) 100%);
+            padding: 40px 16px 60px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: -30%;
+            right: -5%;
+            width: 500px;
+            height: 500px;
+            background: radial-gradient(circle, rgba(212, 175, 55, 0.08) 0%, transparent 70%);
+            border-radius: 50%;
+            pointer-events: none;
+        }
+
+        .hero::after {
+            content: '';
+            position: absolute;
+            bottom: -20%;
+            left: -10%;
+            width: 400px;
+            height: 400px;
+            background: radial-gradient(circle, rgba(196, 30, 58, 0.05) 0%, transparent 70%);
+            border-radius: 50%;
+            pointer-events: none;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 1;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        .logo {
+            font-size: 14px;
+            font-weight: 600;
+            color: var(--accent-gold);
+            margin-bottom: 24px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            font-family: 'Inter', sans-serif;
+        }
+
+        .black-friday-badge {
+            display: inline-block;
+            background-color: var(--cta-red);
+            color: white;
+            padding: 10px 20px;
+            border-radius: 50px;
+            font-size: 12px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            margin-bottom: 24px;
+            animation: pulse 2s infinite;
+            font-family: 'Inter', sans-serif;
+        }
+
+        @keyframes pulse {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.85; }
+        }
+
+        h1 {
+            font-size: 48px;
+            margin-bottom: 20px;
+            line-height: 1.15;
+            color: var(--text-light);
+            font-weight: 700;
+        }
+
+        .highlight {
+            color: var(--accent-gold);
+        }
+
+        .subheading {
+            font-size: 18px;
+            color: var(--text-muted);
+            margin-bottom: 32px;
+            line-height: 1.6;
+            font-weight: 300;
+        }
+
+        .countdown-container {
+            background-color: rgba(196, 30, 58, 0.08);
+            border: 1px solid rgba(196, 30, 58, 0.2);
+            border-radius: 12px;
+            padding: 20px;
+            margin: 24px 0 32px 0;
+            text-align: center;
+            backdrop-filter: blur(10px);
+        }
+
+        .countdown-label {
+            font-size: 12px;
+            color: var(--text-muted);
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            margin-bottom: 12px;
+            font-weight: 600;
+            font-family: 'Inter', sans-serif;
+        }
+
+        .countdown {
+            display: flex;
+            justify-content: center;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+
+        .countdown-item {
+            background-color: rgba(20, 20, 20, 0.6);
+            border: 1px solid rgba(212, 175, 55, 0.15);
+            border-radius: 8px;
+            padding: 10px 14px;
+            min-width: 55px;
+            backdrop-filter: blur(10px);
+        }
+
+        .countdown-number {
+            font-size: 22px;
+            font-weight: 700;
+            color: var(--accent-gold);
+            display: block;
+            font-family: 'Playfair Display', serif;
+        }
+
+        .countdown-label-small {
+            font-size: 10px;
+            color: var(--text-muted);
+            text-transform: uppercase;
+            margin-top: 4px;
+            font-weight: 500;
+            font-family: 'Inter', sans-serif;
+        }
+
+        .offer-box {
+            background: linear-gradient(135deg, rgba(212, 175, 55, 0.08) 0%, rgba(212, 175, 55, 0.03) 100%);
+            border: 2px solid rgba(212, 175, 55, 0.3);
+            border-radius: 16px;
+            padding: 40px 28px;
+            margin: 0;
+            text-align: center;
+            backdrop-filter: blur(10px);
+            box-shadow: 0 8px 32px rgba(212, 175, 55, 0.1);
+        }
+
+        .offer-label {
+            font-size: 16px;
+            color: var(--accent-amber);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 20px;
+            font-weight: 700;
+            font-family: 'Inter', sans-serif;
+            animation: fadeInDown 0.8s ease-out;
+        }
+
+        @keyframes fadeInDown {
+            from {
+                opacity: 0;
+                transform: translateY(-10px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .price-container {
+            display: flex;
+            align-items: baseline;
+            justify-content: center;
+            gap: 4px;
+            margin-bottom: 8px;
+        }
+
+        .price-dollar {
+            font-size: 48px;
+            font-weight: 700;
+            color: var(--accent-gold);
+            font-family: 'Playfair Display', serif;
+        }
+
+        .price-display {
+            font-size: 64px;
+            font-weight: 700;
+            color: var(--accent-gold);
+            font-family: 'Playfair Display', serif;
+            letter-spacing: -2px;
+        }
+
+        .price-period {
+            font-size: 16px;
+            color: var(--text-muted);
+            margin-bottom: 24px;
+            font-weight: 400;
+        }
+
+        .free-gift-banner {
+            background: linear-gradient(135deg, rgba(46, 204, 113, 0.15) 0%, rgba(46, 204, 113, 0.08) 100%);
+            border: 2px solid var(--success-green);
+            padding: 16px;
+            border-radius: 10px;
+            margin-bottom: 24px;
+            text-align: center;
+            animation: slideInUp 0.8s ease-out;
+        }
+
+        @keyframes slideInUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .free-gift-label {
+            font-size: 12px;
+            color: var(--success-green);
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            font-weight: 700;
+            margin-bottom: 6px;
+            font-family: 'Inter', sans-serif;
+        }
+
+        .free-gift-value {
+            font-size: 28px;
+            font-weight: 700;
+            color: var(--success-green);
+            font-family: 'Playfair Display', serif;
+            margin-bottom: 4px;
+        }
+
+        .free-gift-description {
+            font-size: 14px;
+            color: #4ade80;
+            font-weight: 600;
+            font-family: 'Inter', sans-serif;
+        }
+
+        .what-you-get {
+            background-color: rgba(46, 204, 113, 0.08);
+            border: 1px solid rgba(46, 204, 113, 0.2);
+            padding: 16px;
+            border-radius: 8px;
+            margin-bottom: 28px;
+            text-align: left;
+        }
+
+        .what-you-get-title {
+            font-size: 13px;
+            color: var(--success-green);
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            font-weight: 700;
+            margin-bottom: 12px;
+            font-family: 'Inter', sans-serif;
+        }
+
+        .what-you-get-items {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        .what-you-get-item {
+            font-size: 14px;
+            color: var(--text-light);
+            font-weight: 500;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .what-you-get-item::before {
+            content: '✓';
+            color: var(--success-green);
+            font-weight: 700;
+            font-size: 16px;
+        }
+
+        .cta-button {
+            display: inline-block;
+            background-color: var(--cta-red);
+            color: white;
+            padding: 16px 40px;
+            border: none;
+            border-radius: 8px;
+            font-size: 15px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1.2px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            width: 100%;
+            max-width: 340px;
+            box-shadow: 0 8px 24px rgba(196, 30, 58, 0.3);
+            font-family: 'Inter', sans-serif;
+        }
+
+        .cta-button:hover {
+            background-color: var(--cta-red-hover);
+            transform: translateY(-2px);
+            box-shadow: 0 12px 32px rgba(196, 30, 58, 0.4);
+        }
+
+        .cta-button:active {
+            transform: translateY(0);
+        }
+
+        .urgency-text {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-top: 20px;
+            font-weight: 400;
+        }
+
+        .urgency-text strong {
+            color: var(--accent-gold);
+            font-weight: 600;
+        }
+
+        .benefits-section {
+            padding: 60px 16px;
+            background-color: var(--primary-dark);
+        }
+
+        .section-title {
+            font-size: 36px;
+            font-weight: 700;
+            text-align: center;
+            margin-bottom: 48px;
+            color: var(--text-light);
+            font-family: 'Playfair Display', serif;
+        }
+
+        .section-title .highlight {
+            color: var(--accent-gold);
+        }
+
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 24px;
+            max-width: 650px;
+            margin: 0 auto;
+        }
+
+        .benefit-card {
+            background: linear-gradient(135deg, rgba(20, 20, 20, 0.5) 0%, rgba(31, 31, 31, 0.3) 100%);
+            border: 1px solid rgba(212, 175, 55, 0.1);
+            padding: 28px;
+            border-radius: 12px;
+            transition: all 0.3s ease;
+            backdrop-filter: blur(10px);
+        }
+
+        .benefit-card:hover {
+            border-color: rgba(212, 175, 55, 0.3);
+            background: linear-gradient(135deg, rgba(20, 20, 20, 0.7) 0%, rgba(31, 31, 31, 0.5) 100%);
+            transform: translateY(-4px);
+        }
+
+        .benefit-title {
+            font-size: 18px;
+            font-weight: 600;
+            color: var(--accent-gold);
+            margin-bottom: 10px;
+            font-family: 'Playfair Display', serif;
+        }
+
+        .benefit-description {
+            font-size: 15px;
+            color: var(--text-muted);
+            line-height: 1.6;
+            font-weight: 300;
+        }
+
+        .social-proof-section {
+            padding: 60px 16px;
+            background-color: var(--secondary-dark);
+            text-align: center;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 24px;
+            max-width: 550px;
+            margin: 0 auto 48px;
+        }
+
+        .stat-card {
+            background: linear-gradient(135deg, rgba(212, 175, 55, 0.05) 0%, rgba(212, 175, 55, 0.02) 100%);
+            border: 1px solid rgba(212, 175, 55, 0.15);
+            padding: 28px;
+            border-radius: 12px;
+            backdrop-filter: blur(10px);
+        }
+
+        .stat-number {
+            font-size: 40px;
+            font-weight: 700;
+            color: var(--accent-gold);
+            margin-bottom: 10px;
+            font-family: 'Playfair Display', serif;
+        }
+
+        .stat-label {
+            font-size: 12px;
+            color: var(--text-muted);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-weight: 500;
+            font-family: 'Inter', sans-serif;
+        }
+
+        .testimonial-section {
+            max-width: 650px;
+            margin: 0 auto;
+        }
+
+        .testimonial-title {
+            font-size: 18px;
+            font-weight: 600;
+            text-align: center;
+            margin-bottom: 28px;
+            color: var(--accent-gold);
+            font-family: 'Playfair Display', serif;
+        }
+
+        .testimonial {
+            background: linear-gradient(135deg, rgba(20, 20, 20, 0.5) 0%, rgba(31, 31, 31, 0.3) 100%);
+            border-left: 3px solid var(--accent-amber);
+            padding: 24px;
+            border-radius: 8px;
+            margin-bottom: 16px;
+            text-align: left;
+            backdrop-filter: blur(10px);
+        }
+
+        .testimonial-text {
+            font-size: 15px;
+            color: var(--text-muted);
+            margin-bottom: 12px;
+            font-style: italic;
+            line-height: 1.6;
+            font-weight: 300;
+        }
+
+        .testimonial-author {
+            font-size: 12px;
+            color: var(--accent-gold);
+            font-weight: 600;
+            font-family: 'Inter', sans-serif;
+        }
+
+        .value-section {
+            padding: 60px 16px;
+            background-color: var(--primary-dark);
+        }
+
+        .value-list {
+            max-width: 650px;
+            margin: 0 auto;
+        }
+
+        .value-item {
+            display: flex;
+            gap: 18px;
+            margin-bottom: 16px;
+            padding: 20px;
+            background: linear-gradient(135deg, rgba(20, 20, 20, 0.5) 0%, rgba(31, 31, 31, 0.3) 100%);
+            border-radius: 10px;
+            border-left: 3px solid var(--accent-gold);
+            backdrop-filter: blur(10px);
+        }
+
+        .value-check {
+            color: var(--success-green);
+            font-weight: 700;
+            font-size: 20px;
+            flex-shrink: 0;
+            margin-top: 2px;
+        }
+
+        .value-text {
+            font-size: 15px;
+            color: var(--text-muted);
+            line-height: 1.5;
+            font-weight: 300;
+        }
+
+        .value-text strong {
+            color: var(--accent-gold);
+            font-weight: 600;
+        }
+
+        .faq-section {
+            padding: 60px 16px;
+            background-color: var(--secondary-dark);
+        }
+
+        .faq-container {
+            max-width: 650px;
+            margin: 0 auto;
+        }
+
+        .faq-item {
+            background: linear-gradient(135deg, rgba(20, 20, 20, 0.5) 0%, rgba(31, 31, 31, 0.3) 100%);
+            border: 1px solid rgba(212, 175, 55, 0.1);
+            border-radius: 10px;
+            margin-bottom: 12px;
+            overflow: hidden;
+            backdrop-filter: blur(10px);
+        }
+
+        .faq-question {
+            padding: 20px;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-weight: 600;
+            color: var(--accent-gold);
+            transition: all 0.3s ease;
+            font-family: 'Inter', sans-serif;
+        }
+
+        .faq-question:hover {
+            background-color: rgba(212, 175, 55, 0.08);
+        }
+
+        .faq-toggle {
+            font-size: 18px;
+            transition: transform 0.3s ease;
+            color: var(--accent-gold);
+        }
+
+        .faq-toggle.active {
+            transform: rotate(180deg);
+        }
+
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease;
+            background-color: rgba(212, 175, 55, 0.04);
+        }
+
+        .faq-answer.active {
+            max-height: 500px;
+        }
+
+        .faq-answer-content {
+            padding: 20px;
+            font-size: 15px;
+            color: var(--text-muted);
+            line-height: 1.6;
+            font-weight: 300;
+        }
+
+        .footer-cta-section {
+            padding: 60px 16px;
+            background: linear-gradient(135deg, var(--secondary-dark) 0%, var(--primary-dark) 100%);
+            text-align: center;
+            border-top: 1px solid rgba(212, 175, 55, 0.1);
+        }
+
+        .footer-cta-title {
+            font-size: 32px;
+            font-weight: 700;
+            margin-bottom: 16px;
+            color: var(--text-light);
+            font-family: 'Playfair Display', serif;
+        }
+
+        .footer-cta-subtitle {
+            font-size: 16px;
+            color: var(--text-muted);
+            margin-bottom: 28px;
+            font-weight: 300;
+        }
+
+        footer {
+            background-color: var(--primary-dark);
+            padding: 32px 16px;
+            text-align: center;
+            border-top: 1px solid rgba(212, 175, 55, 0.1);
+            font-size: 12px;
+            color: var(--text-muted);
+        }
+
+        footer a {
+            color: var(--accent-gold);
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        footer a:hover {
+            color: var(--accent-amber);
+        }
+
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 36px;
+            }
+
+            .price-display {
+                font-size: 52px;
+            }
+
+            .price-dollar {
+                font-size: 40px;
+            }
+
+            .free-gift-value {
+                font-size: 24px;
+            }
+
+            .section-title {
+                font-size: 28px;
+            }
+
+            .stats-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .cta-button {
+                padding: 14px 32px;
+                font-size: 14px;
+            }
+
+            .benefit-card {
+                padding: 20px;
+            }
+
+            .countdown {
+                gap: 8px;
+            }
+
+            .countdown-item {
+                min-width: 48px;
+                padding: 8px 10px;
+            }
+
+            .countdown-number {
+                font-size: 18px;
+            }
+
+            .offer-box {
+                padding: 32px 20px;
+            }
+
+            .offer-label {
+                font-size: 14px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .hero {
+                padding: 24px 12px 40px;
+            }
+
+            h1 {
+                font-size: 28px;
+                margin-bottom: 16px;
+            }
+
+            .price-display {
+                font-size: 44px;
+            }
+
+            .price-dollar {
+                font-size: 36px;
+            }
+
+            .free-gift-value {
+                font-size: 22px;
+            }
+
+            .section-title {
+                font-size: 24px;
+                margin-bottom: 32px;
+            }
+
+            .logo {
+                font-size: 12px;
+                margin-bottom: 16px;
+            }
+
+            .cta-button {
+                padding: 12px 24px;
+                font-size: 13px;
+            }
+
+            .offer-box {
+                padding: 24px 16px;
+                margin: 0;
+            }
+
+            .countdown-item {
+                min-width: 42px;
+                padding: 6px 8px;
+            }
+
+            .countdown-number {
+                font-size: 16px;
+            }
+
+            .stat-number {
+                font-size: 32px;
+            }
+
+            .benefit-card {
+                padding: 16px;
+            }
+
+            .value-item {
+                gap: 12px;
+                padding: 16px;
+            }
+
+            .subheading {
+                font-size: 16px;
+            }
+
+            .footer-cta-title {
+                font-size: 24px;
+            }
+
+            .giveaway-text {
+                font-size: 13px;
+            }
+
+            .giveaway-highlight {
+                font-size: 14px;
+            }
+
+            .offer-label {
+                font-size: 13px;
+            }
+
+            .what-you-get-item {
+                font-size: 13px;
+            }
+
+            .free-gift-label {
+                font-size: 11px;
+            }
+
+            .free-gift-description {
+                font-size: 13px;
+            }
+        }
+
+        button:focus {
+            outline: 2px solid var(--accent-gold);
+            outline-offset: 2px;
+        }
+
+        a:focus {
+            outline: 2px solid var(--accent-gold);
+            outline-offset: 2px;
+        }
+    </style>
+</head>
+<body>
+    <div class="giveaway-banner">
+        <div class="giveaway-text">
+            <span class="giveaway-highlight">Over $350 in Active Free Giveaways</span> • Ends Sunday, November 29
+        </div>
+    </div>
+
+    <section class="hero">
+        <div class="hero-content">
+            <div class="logo">Stogies & Steals Premium</div>
+            <div class="black-friday-badge">Black Friday Exclusive</div>
+            <h1>Join the <span class="highlight">Elite Cigar Community</span> This Black Friday</h1>
+            <p class="subheading">Get a full year of premium membership plus a free $75 El Mango ceramic ashtray</p>
+
+            <div class="countdown-container">
+                <div class="countdown-label">Black Friday Deal Ends In</div>
+                <div class="countdown">
+                    <div class="countdown-item">
+                        <span class="countdown-number" id="days">2</span>
+                        <span class="countdown-label-small">Days</span>
+                    </div>
+                    <div class="countdown-item">
+                        <span class="countdown-number" id="hours">14</span>
+                        <span class="countdown-label-small">Hours</span>
+                    </div>
+                    <div class="countdown-item">
+                        <span class="countdown-number" id="minutes">32</span>
+                        <span class="countdown-label-small">Minutes</span>
+                    </div>
+                    <div class="countdown-item">
+                        <span class="countdown-number" id="seconds">45</span>
+                        <span class="countdown-label-small">Seconds</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="offer-box">
+                <div class="offer-label">Limited Time Offer</div>
+                <div class="price-container">
+                    <span class="price-dollar">$</span>
+                    <span class="price-display">96</span>
+                </div>
+                <div class="price-period">for 1 full year of premium membership</div>
+
+                <div class="free-gift-banner">
+                    <div class="free-gift-label">Plus FREE</div>
+                    <div class="free-gift-value">$75 Value</div>
+                    <div class="free-gift-description">El Mango 3lb Ceramic Ashtray</div>
+                </div>
+
+                <div class="what-you-get">
+                    <div class="what-you-get-title">Claim Now & Get:</div>
+                    <div class="what-you-get-items">
+                        <div class="what-you-get-item">Instant Access to Community</div>
+                        <div class="what-you-get-item">Free $75 Ceramic Ashtray</div>
+                        <div class="what-you-get-item">Weekly Curated Deals</div>
+                    </div>
+                </div>
+
+                <button class="cta-button" onclick="handleCTA()">Claim Your Membership Now</button>
+                <div class="urgency-text">Instant Access • Free Gift Included • <strong>160+ Members Already Enjoying</strong></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="benefits-section">
+        <h2 class="section-title">What You Get With <span class="highlight">Premium Membership</span></h2>
+        <div class="benefits-grid">
+            <div class="benefit-card">
+                <div class="benefit-title">Exclusive Partnerships</div>
+                <div class="benefit-description">Access private discount codes and exclusive deals from premium cigar partners</div>
+            </div>
+            <div class="benefit-card">
+                <div class="benefit-title">Weekly Curated Deals</div>
+                <div class="benefit-description">Our deal hunters find the best opportunities—save thousands on premium cigars</div>
+            </div>
+            <div class="benefit-card">
+                <div class="benefit-title">Virtual Cigar Lounge</div>
+                <div class="benefit-description">Hang out and smoke virtually with 160+ like-minded cigar enthusiasts</div>
+            </div>
+            <div class="benefit-card">
+                <div class="benefit-title">Active Community Channels</div>
+                <div class="benefit-description">Chat, collaborate, ask questions, and learn from fellow cigar aficionados</div>
+            </div>
+            <div class="benefit-card">
+                <div class="benefit-title">Hobby Channels</div>
+                <div class="benefit-description">Whiskey, bourbon, outdoors, golf, and more—connect over shared interests</div>
+            </div>
+            <div class="benefit-card">
+                <div class="benefit-title">Exclusive Private Blends</div>
+                <div class="benefit-description">Exclusive Stogies & Steals Private Blends. Premium Nicaraguan Hand-Rolled Cigars. At Unbeatable Prices.</div>
+            </div>
+        </div>
+    </section>
+
+    <section class="social-proof-section">
+        <h2 class="section-title">Why Join <span class="highlight">Stogies & Steals Premium</span></h2>
+        
+        <div class="stats-grid">
+            <div class="stat-card">
+                <div class="stat-number">23K+</div>
+                <div class="stat-label">Free Newsletter Subscribers</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number">160+</div>
+                <div class="stat-label">Active Premium Members</div>
+            </div>
+        </div>
+
+        <div class="testimonial-section">
+            <h3 class="testimonial-title">What Members Are Saying</h3>
+            <div class="testimonial">
+                <div class="testimonial-text">"The deals alone have saved me hundreds. The community is incredible—finally a place where I can talk cigars with people who actually get it."</div>
+                <div class="testimonial-author">Premium Member</div>
+            </div>
+            <div class="testimonial">
+                <div class="testimonial-text">"The private blends are absolutely worth it. Premium quality at prices that make sense. This membership pays for itself in the first month."</div>
+                <div class="testimonial-author">Premium Member</div>
+            </div>
+        </div>
+    </section>
+
+    <section class="value-section">
+        <h2 class="section-title">Your <span class="highlight">Real Value</span></h2>
+        <div class="value-list">
+            <div class="value-item">
+                <div class="value-check">✓</div>
+                <div class="value-text"><strong>Free El Mango Ashtray:</strong> $75 value included with your membership</div>
+            </div>
+            <div class="value-item">
+                <div class="value-check">✓</div>
+                <div class="value-text"><strong>Exclusive Deals:</strong> Thousands in annual savings through partnerships and curated offers</div>
+            </div>
+            <div class="value-item">
+                <div class="value-check">✓</div>
+                <div class="value-text"><strong>Private Blends:</strong> Access to premium Nicaraguan cigars at competitive prices—often pays for membership in first month</div>
+            </div>
+            <div class="value-item">
+                <div class="value-check">✓</div>
+                <div class="value-text"><strong>Community Access:</strong> 160+ members, virtual lounge, chat channels, and hobby communities</div>
+            </div>
+            <div class="value-item">
+                <div class="value-check">✓</div>
+                <div class="value-text"><strong>Weekly Newsletter:</strong> Curated deals and opportunities from our deal hunters</div>
+            </div>
+            <div class="value-item">
+                <div class="value-check">✓</div>
+                <div class="value-text"><strong>Expert Community:</strong> Learn from experienced cigar enthusiasts and ask questions anytime</div>
+            </div>
+        </div>
+    </section>
+
+    <section class="faq-section">
+        <h2 class="section-title">Frequently Asked <span class="highlight">Questions</span></h2>
+        <div class="faq-container">
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFAQ(this)">
+                    <span>What exactly is included in the premium membership?</span>
+                    <span class="faq-toggle">▼</span>
+                </div>
+                <div class="faq-answer">
+                    <div class="faq-answer-content">
+                        Your membership includes: exclusive partnership discounts, weekly curated deals, access to our virtual cigar lounge, active community chat channels, hobby channels (whiskey, bourbon, outdoors, golf, etc.), and early access to our private blend cigars at competitive prices. Plus, you get the free $75 El Mango ceramic ashtray right away.
+                    </div>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFAQ(this)">
+                    <span>When do I get my free ashtray?</span>
+                    <span class="faq-toggle">▼</span>
+                </div>
+                <div class="faq-answer">
+                    <div class="faq-answer-content">
+                        Your free El Mango 3lb ceramic ashtray will be shipped 5-7 business days after your membership is confirmed. You'll receive tracking information via email.
+                    </div>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFAQ(this)">
+                    <span>Is this a one-time payment or recurring?</span>
+                    <span class="faq-toggle">▼</span>
+                </div>
+                <div class="faq-answer">
+                    <div class="faq-answer-content">
+                        This is a one-time annual payment of $96 for a full year of premium membership. You'll have the option to renew at the end of your membership year, but there's no automatic recurring charge.
+                    </div>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFAQ(this)">
+                    <span>How many members are currently in the community?</span>
+                    <span class="faq-toggle">▼</span>
+                </div>
+                <div class="faq-answer">
+                    <div class="faq-answer-content">
+                        We currently have 160+ active premium members enjoying the community, exclusive deals, and private blends. The community is growing, and you'll be joining a tight-knit group of serious cigar enthusiasts.
+                    </div>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFAQ(this)">
+                    <span>What if I'm not satisfied with my membership?</span>
+                    <span class="faq-toggle">▼</span>
+                </div>
+                <div class="faq-answer">
+                    <div class="faq-answer-content">
+                        We're confident you'll love the community and deals. If you have any concerns, reach out to our support team at stogiesandsteals@gmail.com within 30 days of purchase, and we'll work with you to make it right.
+                    </div>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFAQ(this)">
+                    <span>Can I gift this membership to someone?</span>
+                    <span class="faq-toggle">▼</span>
+                </div>
+                <div class="faq-answer">
+                    <div class="faq-answer-content">
+                        Absolutely! This makes a perfect gift for the cigar enthusiast in your life. Contact us at stogiesandsteals@gmail.com to arrange a gift membership, and we'll make sure it's set up perfectly.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="footer-cta-section">
+        <h2 class="footer-cta-title">Ready to Join the <span class="highlight">Elite Community</span></h2>
+        <p class="footer-cta-subtitle">Lock in your Black Friday price today. This deal won't last long.</p>
+        <button class="cta-button" onclick="handleCTA()">Claim Your $96 Membership + Free Gift</button>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Stogies & Steals Premium. All rights reserved.</p>
+        <p style="margin-top: 12px;">
+            <a href="mailto:stogiesandsteals@gmail.com">Contact Us</a> • 
+            <a href="#">Privacy Policy</a> • 
+            <a href="#">Terms of Service</a>
+        </p>
+    </footer>
+
+    <script>
+        function updateCountdown() {
+            const blackFridayEnd = new Date('2025-11-29T23:59:59-05:00').getTime();
+            const now = new Date().getTime();
+            const distance = blackFridayEnd - now;
+
+            if (distance < 0) {
+                document.getElementById('days').textContent = '0';
+                document.getElementById('hours').textContent = '0';
+                document.getElementById('minutes').textContent = '0';
+                document.getElementById('seconds').textContent = '0';
+                return;
+            }
+
+            const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+            const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+            const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+            document.getElementById('days').textContent = days;
+            document.getElementById('hours').textContent = hours;
+            document.getElementById('minutes').textContent = minutes;
+            document.getElementById('seconds').textContent = seconds;
+        }
+
+        updateCountdown();
+        setInterval(updateCountdown, 1000);
+
+        function toggleFAQ(element) {
+            const answer = element.nextElementSibling;
+            const toggle = element.querySelector('.faq-toggle');
+            
+            answer.classList.toggle('active');
+            toggle.classList.toggle('active');
+        }
+
+        function handleCTA() {
+            fbq('track', 'Lead', {
+                value: 96.00,
+                currency: 'USD',
+                content_name: 'Stogies & Steals Premium Membership'
+            });
+
+            window.location.href = 'https://buy.stripe.com/aFaeVd84c0u47JNbFD5Vu0a';
+        }
+
+        window.addEventListener('load', function() {
+            fbq('track', 'ViewContent', {
+                content_name: 'Stogies & Steals Premium Landing Page',
+                content_type: 'product',
+                value: 96.00,
+                currency: 'USD'
+            });
+        });
+
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth' });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
